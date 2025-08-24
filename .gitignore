@@ -1,0 +1,19 @@
+# Environment
+.env
+*.env
+
+# Python cache/venv
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# API credentials and tokens
+client_secret.json
+*.pickle
+playlist_cache.json
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
